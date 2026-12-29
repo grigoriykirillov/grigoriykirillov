@@ -10,4 +10,4 @@
 
 * **[CircularBuffer](https://github.com/grigoriykirillov/CircularBuffer)**
 
-  *A header-only C++17 ring buffer with fixed or growing capacity and random-access iterators.*
+  *A fully STL-compatible, header-only C++17 ring buffer with fixed or growing capacity and random-access iterators.*
