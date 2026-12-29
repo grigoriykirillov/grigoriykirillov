@@ -1,16 +1,13 @@
-## Hi there 👋
+### Tech Stack
 
-<!--
-**grigoriykirillov/grigoriykirillov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![C++](https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++3.svg) ![C#](https://ziadoua.github.io/m3-Markdown-Badges/badges/CSharp/csharp3.svg)
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **[ValStore](https://github.com/grigoriykirillov/ValStore)**
+
+  *An in-memory C++23 key–value database with key expiration and geospatial queries. Runs as an embedded library or a TCP server.*
+
+* **[CircularBuffer](https://github.com/grigoriykirillov/CircularBuffer)**
+
+  *A header-only C++17 ring buffer with fixed or growing capacity and random-access iterators.*
